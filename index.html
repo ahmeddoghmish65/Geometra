@@ -1,0 +1,1888 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Geometri a Milano al tuo fianco: pratiche edilizie (CILA, SCIA, permesso di costruire), pratiche catastali (DOCFA, Pregeo, frazionamenti), progettazione, sicurezza nei cantieri, APE, perizie e rilievi con laser scanner. Preventivo gratuito.">
+  <meta name="author" content="Studio Tecnico Geometri Bianchi">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f2a47" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1622" media="(prefers-color-scheme: dark)">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="Geometri Bianchi — Geometri a Milano | Pratiche edilizie, catasto e ristrutturazioni">
+  <meta property="og:description" content="Geometri a Milano al tuo fianco: pratiche edilizie, catastali, sicurezza nei cantieri, APE, perizie e rilievi. Preventivo gratuito.">
+  <meta property="og:site_name" content="Geometri Bianchi">
+
+  <title>Geometri Bianchi — Geometri a Milano | Pratiche edilizie, catasto e ristrutturazioni</title>
+
+  <!-- Favicon (icona SVG inline data URI) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%230f2a47'/%3E%3Cpath d='M14 33 24 13 34 33Z' fill='none' stroke='%23ffffff' stroke-width='2.4' stroke-linejoin='round'/%3E%3Ccircle cx='24' cy='28' r='2.6' fill='%23d45a30'/%3E%3C/svg%3E">
+
+  <!--
+    ============================================================================
+    DATI LO STUDIO — SEGNAPOSTO DA SOSTITUIRE PRIMA DELLA PUBBLICAZIONE
+    ----------------------------------------------------------------------------
+    Nome studio        : Geometri Bianchi  (Studio Tecnico Geometri Bianchi)
+    Geom. / Nat.       : Geom. Andrea Bianchi — iscritto al Collegio dei Geometri di Milano n. 12345
+    Indirizzo           : Via delle Industrie 12, 20146 Milano (MI)
+    Tel / WhatsApp      : +39 02 5550 1234
+    Email               : info@geometri-bianchi.it
+    P.IVA               : 01234567890
+    Attivo dal          : 2014 — Attivo in Milano e provincia
+    Tutte le altre informazioni (testi segnaposto, testimonianze, progetti,
+    mappa, orari) sono da verificare e sostituire prima della pubblicazione.
+    ============================================================================
+  -->
+
+  <!-- Dati strutturati: LocalBusiness (Studio Tecnico Geometri) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Geometri Bianchi",
+    "description": "Studio di geometria a Milano: pratiche edilizie (CILA, SCIA, permesso di costruire, sanatorie), pratiche catastali (DOCFA, Pregeo, frazionamenti), progettazione e direzione lavori, sicurezza nei cantieri, APE e efficienza energetica, perizie, tabelle millesimali, rilievi con laser scanner.",
+    "telephone": "+390255501234",
+    "email": "info@geometri-bianchi.it",
+    "image": "https://www.geometri-bianchi.it/immagine-studio.jpg",
+    "priceRange": "€€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via delle Industrie 12",
+      "postalCode": "20146",
+      "addressLocality": "Milano",
+      "addressRegion": "MI",
+      "addressCountry": "IT"
+    },
+    "areaServed": ["Milano", "Provincia di Milano"],
+    "openingHours": ["Mo-Fr 08:30-18:30", "Sa 09:00-12:30"]
+  }
+  </script>
+
+  <!-- Dati strutturati: FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quanto costa una CILA a Milano?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Il costo dipende dalla complessità e dalle dimensioni dell'intervento. Ricevi un preventivo scritto prima di iniziare, senza vincoli."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quanto tempo serve per una pratica catastale?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Tipicamente da 2 a 4 settimane per un DOCFA, con variazioni per i frazionamenti e le volture."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Cosa fa un geometra?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Un geometra è un tecnico specializzato nelle misurazioni, nella pratica edilizia e catastale, nella pianificazione e nella sicurezza nei cantieri."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qual è la differenza tra CILA e permesso di costruire?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La CILA è una comunicazione per interventi di ridotta entità senza deposito di progetto; il permesso di costruire richiede progetto e approvazione."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Lo studio è presente fuori dal capoluogo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sì: operiamo in Milano e in tutta la provincia, inclusi Monza, Lodi, Bresso e Rho."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ============================================================
+       Tokens
+       ============================================================ */
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --surface-2: #edf1f6;
+      --ink: #0f2a47;
+      --body: #3d4c61;
+      --muted: #6b7a8f;
+      --line: #dde3ea;
+      --grid-line: rgba(15, 42, 71, 0.05);
+      --accent: #b3451e;
+      --accent-strong: #8f3413;
+      --accent-text: #b3451e;
+      --accent-soft: #f9ece5;
+      --accent-ring: rgba(179, 69, 30, 0.18);
+      --hero-hatch: rgba(15, 42, 71, 0.035);
+      --navy: #0f2a47;
+      --navy-2: #16334f;
+      --footer-bg: #0e2138;
+      --tile-bg: #10294a;
+      --shadow-sm: 0 2px 8px rgba(15, 42, 71, 0.06);
+      --shadow-md: 0 14px 34px rgba(15, 42, 71, 0.10);
+      --radius: 14px;
+      --radius-lg: 20px;
+      --font-display: "Manrope", "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      --font-body: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      --font-mono: ui-monospace, "SF Mono", "Cascadia Code", "Roboto Mono", Menlo, Consolas, monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0d1622;
+      --surface: #15212f;
+      --surface-2: #1b2a3b;
+      --ink: #eef3f9;
+      --body: #c2cedb;
+      --muted: #93a3b5;
+      --line: #26364c;
+      --grid-line: rgba(255, 255, 255, 0.05);
+      --accent: #d45a30;
+      --accent-strong: #e0703f;
+      --accent-text: #ef8a54;
+      --accent-soft: #2a1b16;
+      --accent-ring: rgba(212, 90, 48, 0.32);
+      --hero-hatch: rgba(255, 255, 255, 0.045);
+      --navy: #0f2a47;
+      --navy-2: #16334f;
+      --footer-bg: #0a1420;
+      --tile-bg: #122544;
+      --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.30);
+      --shadow-md: 0 16px 36px rgba(0, 0, 0, 0.45);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0d1622;
+        --surface: #15212f;
+        --surface-2: #1b2a3b;
+        --ink: #eef3f9;
+        --body: #c2cedb;
+        --muted: #93a3b5;
+        --line: #26364c;
+        --grid-line: rgba(255, 255, 255, 0.05);
+        --accent: #d45a30;
+        --accent-strong: #e0703f;
+        --accent-text: #ef8a54;
+        --accent-soft: #2a1b16;
+        --accent-ring: rgba(212, 90, 48, 0.32);
+        --hero-hatch: rgba(255, 255, 255, 0.045);
+        --footer-bg: #0a1420;
+        --tile-bg: #122544;
+        --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.30);
+        --shadow-md: 0 16px 36px rgba(0, 0, 0, 0.45);
+      }
+    }
+
+    /* ============================================================
+       Base
+       ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--body);
+      line-height: 1.6;
+      font-size: 1rem;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    img, svg { max-width: 100%; }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      color: var(--ink);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+      margin: 0;
+    }
+
+    p { margin: 0; }
+
+    a { color: var(--accent-text); }
+
+    ::selection { background: var(--accent); color: #fff; }
+
+    .container { width: min(1180px, 100% - 2.5rem); margin-inline: auto; }
+
+    section[id] { scroll-margin-top: 96px; }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -64px;
+      left: 1rem;
+      z-index: 1000;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: top 0.2s ease;
+    }
+    .skip-link:focus { top: 0.75rem; }
+
+    .mono { font-family: var(--font-mono); }
+
+    .texture-hatch { position: relative; }
+    .texture-hatch::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image: repeating-linear-gradient(
+        45deg,
+        var(--hero-hatch) 0 1px,
+        transparent 1px 9px
+      );
+    }
+
+    /* ============================================================
+       Scroll reveal
+       ============================================================ */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.2, 0.6, 0.2, 1);
+    }
+    .reveal.is-visible { opacity: 1; transform: none; }
+
+    /* ============================================================
+       Header
+       ============================================================ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(255, 255, 255, 0.86);
+      -webkit-backdrop-filter: blur(14px) saturate(1.4);
+      backdrop-filter: blur(14px) saturate(1.4);
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+    }
+    [data-theme="dark"] .site-header { background: rgba(13, 22, 34, 0.82); }
+    .site-header.is-scrolled {
+      border-bottom-color: var(--line);
+      box-shadow: var(--shadow-sm);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      height: 76px;
+    }
+
+    .logo { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; min-width: 0; }
+    .logo-mark { width: 48px; height: 48px; flex: none; }
+    .logo-text { display: flex; flex-direction: column; line-height: 1.1; min-width: 0; }
+    .logo-name { font-family: var(--font-display); font-weight: 800; font-size: 1.12rem; color: var(--ink); letter-spacing: -0.02em; white-space: nowrap; }
+    .logo-sub { font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin-top: 0.22rem; white-space: nowrap; }
+
+    .main-nav { display: flex; align-items: center; gap: 0.25rem; }
+    .main-nav a {
+      text-decoration: none;
+      color: var(--body);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.5rem 0.75rem;
+      border-radius: 8px;
+      transition: color 0.2s, background 0.2s;
+    }
+    .main-nav a:hover { color: var(--ink); background: var(--surface-2); }
+
+    .header-actions { display: flex; align-items: center; gap: 0.6rem; }
+
+    .icon-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 42px; height: 42px; border-radius: 10px;
+      border: 1px solid var(--line); background: var(--surface);
+      color: var(--ink); cursor: pointer;
+      transition: border-color 0.2s, background 0.2s, color 0.2s;
+      flex: none;
+    }
+    .icon-btn:hover { border-color: var(--accent); color: var(--accent-text); }
+    .icon-btn svg { width: 20px; height: 20px; }
+
+    [data-theme="dark"] .icon-sun { display: none; }
+    [data-theme="light"] .icon-moon { display: none; }
+
+    .btn {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-family: var(--font-body); font-weight: 700; text-decoration: none;
+      border-radius: 10px; cursor: pointer; border: 1px solid transparent;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+      line-height: 1.2;
+    }
+    .btn svg { flex: none; }
+    .btn-primary {
+      background: var(--accent); color: #fff;
+      padding: 0.7rem 1.35rem; font-size: 0.92rem;
+      box-shadow: 0 6px 18px rgba(179, 69, 30, 0.28);
+    }
+    .btn-primary:hover { background: var(--accent-strong); transform: translateY(-1px); box-shadow: 0 10px 24px rgba(179, 69, 30, 0.34); }
+    .btn-secondary {
+      background: var(--surface); color: var(--ink);
+      border-color: var(--line); padding: 0.7rem 1.3rem; font-size: 0.92rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-secondary:hover { border-color: var(--accent); color: var(--accent-text); transform: translateY(-1px); }
+    .btn-sm { padding: 0.55rem 1.05rem; font-size: 0.88rem; }
+
+    .menu-toggle { display: none; }
+
+    .mobile-menu {
+      display: none;
+      position: absolute;
+      top: 76px;
+      left: 0; right: 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
+      box-shadow: var(--shadow-md);
+      padding: 0.75rem 1.25rem 1.25rem;
+      z-index: 55;
+    }
+    .mobile-menu a {
+      display: block; padding: 0.8rem 0.75rem; border-radius: 10px;
+      color: var(--ink); font-weight: 700; text-decoration: none; text-align: left;
+      border-bottom: 1px solid var(--line);
+    }
+    .mobile-menu a:last-of-type { border-bottom: 0; }
+    .mobile-menu a:hover { background: var(--surface-2); }
+    .mobile-menu .btn-primary { justify-content: center; margin-top: 0.6rem; }
+
+    /* ============================================================
+       Hero
+       ============================================================ */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+      background: var(--bg);
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(900px 480px at 82% -10%, rgba(179, 69, 30, 0.08), transparent 60%),
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+      background-size: auto, 46px 46px, 46px 46px;
+      mask-image: linear-gradient(to bottom, black 55%, transparent);
+      -webkit-mask-image: linear-gradient(to bottom, black 55%, transparent);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background-image: repeating-linear-gradient(45deg, var(--hero-hatch) 0 1px, transparent 1px 9px);
+      opacity: 0.9;
+    }
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: clamp(2rem, 4.5vw, 4rem);
+      align-items: center;
+      padding: clamp(3rem, 6vw, 5rem) 0 clamp(3rem, 5vw, 4.5rem);
+    }
+
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 0.55rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid var(--line);
+      background: var(--surface);
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      margin: 0 0 1.4rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .hero-eyebrow .pulse {
+      width: 9px; height: 9px; border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 0 rgba(179, 69, 30, 0.5);
+      animation: pulse 2.4s infinite;
+    }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(179, 69, 30, 0.45); }
+      70% { box-shadow: 0 0 0 12px rgba(179, 69, 30, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(179, 69, 30, 0); }
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 4.4vw, 3.35rem);
+      font-weight: 800;
+      line-height: 1.08;
+      margin-bottom: 1.25rem;
+    }
+    .hero h1 .hl { color: var(--accent-text); position: relative; white-space: nowrap; }
+    .hero h1 .hl::after {
+      content: "";
+      position: absolute; left: 0; right: 0; bottom: 0.06em;
+      height: 0.34em;
+      background: linear-gradient(to right, var(--accent-soft), transparent);
+      z-index: -1;
+      border-radius: 4px;
+    }
+
+    .hero-sub { font-size: clamp(1.02rem, 1.4vw, 1.16rem); color: var(--body); max-width: 34rem; margin-bottom: 1.8rem; }
+
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 2.2rem; }
+    .hero-ctas .btn-primary { padding: 0.9rem 1.6rem; font-size: 1rem; }
+    .hero-ctas .btn-secondary { padding: 0.9rem 1.5rem; font-size: 1rem; }
+
+    .hero-stats { display: flex; gap: clamp(1.1rem, 2.6vw, 2rem); border-top: 1px solid var(--line); padding-top: 1.45rem; max-width: 34rem; flex-wrap: wrap; }
+    .stat { min-width: 5.6rem; }
+    .stat-num { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.5rem, 2.2vw, 1.95rem); color: var(--ink); line-height: 1; display: flex; align-items: baseline; gap: 0.1rem; }
+    .stat-num .unit { font-size: 0.62em; color: var(--accent-text); font-weight: 800; letter-spacing: -0.01em; }
+    .stat-label { font-size: 0.78rem; color: var(--muted); margin-top: 0.4rem; line-height: 1.35; }
+
+    .hero-plan { margin: 0; position: relative; }
+    .hero-plan figcaption {
+      display: flex; justify-content: space-between; gap: 1rem;
+      font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+      margin-top: 0.55rem;
+    }
+    .plan-frame {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: clamp(0.8rem, 2vw, 1.35rem);
+      box-shadow: var(--shadow-md);
+    }
+    .plan-frame::before, .plan-frame::after,
+    .corner-mark { content: ""; position: absolute; width: 22px; height: 22px; border-color: var(--accent); border-style: solid; border-width: 0; }
+    .plan-frame::before { top: -1px; left: -1px; border-top-width: 3px; border-left-width: 3px; border-top-left-radius: var(--radius-lg); }
+    .plan-frame::after { bottom: -1px; right: -1px; border-bottom-width: 3px; border-right-width: 3px; border-bottom-right-radius: var(--radius-lg); }
+
+    .plan-svg { width: 100%; height: auto; display: block; }
+
+    /* Planimetria SVG (tipizzazioni via CSS) */
+    .p-wall { stroke: var(--ink); stroke-width: 5; fill: none; }
+    .p-wall-inset { stroke: var(--ink); stroke-width: 1.1; fill: none; opacity: 0.5; }
+    .p-part { stroke: var(--ink); stroke-width: 3.5; fill: none; }
+    .p-part-inset { stroke: var(--ink); stroke-width: 1; fill: none; opacity: 0.45; }
+    .p-win { stroke: var(--ink); stroke-width: 1.3; fill: none; }
+    .p-window-fill { fill: var(--surface); }
+    .p-thin { stroke: var(--ink); stroke-width: 1.1; fill: none; opacity: 0.75; }
+    .p-thin-faint { stroke: var(--ink); stroke-width: 1.1; fill: none; opacity: 0.4; }
+    .p-label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.14em; fill: var(--muted); font-weight: 600; }
+    .p-accent { stroke: var(--accent); fill: none; stroke-width: 1.4; }
+    .p-accent-fill { fill: var(--accent); }
+    .p-dim-text { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.08em; fill: var(--accent-text); font-weight: 700; }
+    .p-hatch { stroke: var(--ink); stroke-width: 1.1; opacity: 0.14; }
+    .p-fixture { stroke: var(--ink); stroke-width: 1.4; fill: none; opacity: 0.85; }
+    .p-fill-soft { fill: var(--surface-2); }
+    .p-north { stroke: var(--ink); fill: var(--surface); }
+    .p-title { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.22em; fill: var(--muted); font-weight: 600; }
+
+    /* ============================================================
+       Section headers
+       ============================================================ */
+    .section { padding: clamp(3.5rem, 6.5vw, 5.5rem) 0; position: relative; }
+    .section-alt { background: var(--surface-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .section-head { max-width: 46rem; margin-bottom: clamp(2rem, 4vw, 3rem); }
+    .section-head.center { margin-inline: auto; text-align: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      font-family: var(--font-mono); font-size: 0.7rem; font-weight: 700;
+      letter-spacing: 0.22em; text-transform: uppercase; color: var(--accent-text);
+      margin: 0 0 1rem;
+    }
+    .eyebrow::before { content: ""; width: 11px; height: 11px; background: var(--accent); border-radius: 2px; }
+    .section-head h2 { font-size: clamp(1.7rem, 3.1vw, 2.4rem); font-weight: 800; margin-bottom: 0.9rem; }
+    .section-head p { color: var(--body); font-size: 1.05rem; }
+
+    /* ============================================================
+       Services
+       ============================================================ */
+    .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.35rem 1.45rem;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      display: flex; flex-direction: column; gap: 0.7rem;
+    }
+    .service-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); border-color: var(--accent); }
+    .service-icon {
+      width: 52px; height: 52px; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--navy); color: #fff;
+      transition: background 0.25s ease, color 0.25s ease;
+    }
+    .service-card:hover .service-icon { background: var(--accent); }
+    .service-icon svg { width: 26px; height: 26px; }
+    .service-card h3 { font-size: 1.02rem; font-weight: 800; }
+    .service-card p { font-size: 0.88rem; line-height: 1.55; color: var(--body); }
+
+    /* ============================================================
+       Come lavoriamo
+       ============================================================ */
+    .steps-grid { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
+    .steps-grid::before {
+      content: "";
+      position: absolute;
+      left: 4%; right: 4%; top: 42px;
+      border-top: 2px dashed var(--line);
+      z-index: 0;
+    }
+    .step { position: relative; z-index: 1; padding: 0 0.35rem; }
+    .step-num {
+      width: 64px; height: 64px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: var(--surface); border: 1px solid var(--line);
+      font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; color: var(--accent-text);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 1.15rem;
+      position: relative;
+    }
+    .step-num::after { content: ""; position: absolute; inset: -7px; border-radius: 50%; border: 1.5px solid var(--line); }
+    .step h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 0.5rem; }
+    .step p { font-size: 0.9rem; line-height: 1.6; }
+
+    /* ============================================================
+       Vantaggi
+       ============================================================ */
+    .advantages { background: var(--navy); color: #e7edf5; position: relative; overflow: hidden; }
+    .advantages::before {
+      content: "";
+      position: absolute; inset: 0;
+      background-image: radial-gradient(760px 360px at 88% -10%, rgba(212, 90, 48, 0.22), transparent 62%), linear-gradient(rgba(255,255,255,0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.045) 1px, transparent 1px);
+      background-size: auto, 46px 46px, 46px 46px;
+      mask-image: linear-gradient(to bottom, black, transparent 92%);
+      -webkit-mask-image: linear-gradient(to bottom, black, transparent 92%);
+    }
+    .advantages-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; position: relative; z-index: 1; }
+    .advantage {
+      background: rgba(255, 255, 255, 0.055);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      border-radius: var(--radius);
+      padding: 1.5rem 1.35rem;
+      transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+    }
+    .advantage:hover { transform: translateY(-4px); border-color: rgba(212, 90, 48, 0.55); background: rgba(255,255,255,0.085); }
+    .advantage-icon {
+      width: 46px; height: 46px; border-radius: 10px;
+      background: var(--accent); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 1rem;
+    }
+    .advantage-icon svg { width: 23px; height: 23px; }
+    .advantage h3 { color: #fff; font-size: 1.06rem; font-weight: 800; margin-bottom: 0.5rem; }
+    .advantage p { color: #b9c6d6; font-size: 0.88rem; line-height: 1.6; }
+    .advantages .eyebrow { color: #ef8a54; }
+    .advantages .eyebrow::before { background: #ef8a54; }
+    .advantages h2, .advantages .section-head p { color: #fff; }
+    .advantages .section-head p { color: #c2cedb; }
+
+    /* ============================================================
+       Progetti
+       ============================================================ */
+    .projects-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem; }
+    .project-card { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--surface); box-shadow: var(--shadow-sm); transition: transform 0.25s ease, box-shadow 0.25s ease; }
+    .project-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+    .project-thumb {
+      position: relative; aspect-ratio: 4 / 3; overflow: hidden;
+      background: var(--tile-bg);
+      display: block;
+    }
+    .project-thumb svg { width: 100%; height: 100%; display: block; transition: transform 0.5s ease; }
+    .project-card:hover .project-thumb svg { transform: scale(1.04); }
+    .project-tag {
+      position: absolute; top: 0.7rem; left: 0.7rem;
+      font-family: var(--font-mono); font-size: 0.6rem; font-weight: 700; letter-spacing: 0.16em;
+      color: #f4c8ae; background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(255,255,255,0.14);
+      padding: 0.28rem 0.55rem; border-radius: 6px;
+      text-transform: uppercase;
+    }
+    .project-scale {
+      position: absolute; bottom: 0.7rem; right: 0.7rem;
+      font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.12em;
+      color: rgba(255,255,255,0.65);
+    }
+    .project-body { padding: 1.1rem 1.1rem 1.2rem; }
+    .project-cat { font-family: var(--font-mono); font-size: 0.64rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-text); font-weight: 700; }
+    .project-body h3 { font-size: 1.02rem; font-weight: 800; margin: 0.4rem 0 0.25rem; line-height: 1.3; }
+    .project-body p { font-size: 0.82rem; color: var(--muted); line-height: 1.45; }
+
+    /* ============================================================
+       Recensioni
+       ============================================================ */
+    .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+    .testimonial {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
+      padding: 1.6rem 1.5rem; box-shadow: var(--shadow-sm);
+      display: flex; flex-direction: column; gap: 0.9rem;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .testimonial:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .stars { display: flex; gap: 0.28rem; }
+    .stars svg { width: 18px; height: 18px; fill: var(--accent); }
+    .quote {
+      font-size: 0.99rem; color: var(--body); line-height: 1.65;
+      border-left: 3px solid var(--accent); padding-left: 0.9rem;
+      font-style: italic;
+      flex: 1;
+    }
+    .testimonial footer { display: flex; align-items: center; gap: 0.75rem; }
+    .avatar {
+      width: 44px; height: 44px; border-radius: 50%; flex: none;
+      background: var(--navy); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-display); font-weight: 800; font-size: 0.95rem;
+    }
+    .testimonial cite { font-style: normal; line-height: 1.3; }
+    .testimonial cite strong { display: block; color: var(--ink); font-size: 0.92rem; }
+    .testimonial cite span { font-size: 0.78rem; color: var(--muted); }
+
+    /* ============================================================
+       FAQ
+       ============================================================ */
+    .faq-list { border-top: 1px solid var(--line); }
+    .faq-item { border-bottom: 1px solid var(--line); }
+    .faq-q {
+      width: 100%;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      padding: 1.25rem 0.25rem 1.25rem 0.25rem;
+      background: none; border: 0; cursor: pointer; text-align: left;
+      font-family: var(--font-body); font-weight: 700; color: var(--ink);
+      font-size: 1.02rem; line-height: 1.45;
+      transition: color 0.2s;
+    }
+    .faq-q:hover { color: var(--accent-text); }
+    .faq-q .faq-chevron { flex: none; width: 30px; height: 30px; border-radius: 8px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); color: var(--accent-text); transition: transform 0.3s ease, background 0.2s ease; }
+    .faq-q[aria-expanded="true"] { color: var(--accent-text); }
+    .faq-q[aria-expanded="true"] .faq-chevron { transform: rotate(180deg); background: var(--accent-soft); border-color: var(--accent-soft); }
+    .faq-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.35s ease; }
+    .faq-item.open .faq-panel { grid-template-rows: 1fr; }
+    .faq-panel-inner { overflow: hidden; min-height: 0; }
+    .faq-panel-inner p { padding: 0 0.25rem 1.4rem; max-width: 46rem; color: var(--body); font-size: 0.95rem; line-height: 1.7; }
+
+    /* ============================================================
+       Contatti
+       ============================================================ */
+    .contact-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 1.5rem; align-items: start; }
+
+    .form-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
+      padding: clamp(1.4rem, 2.6vw, 2rem); box-shadow: var(--shadow-md);
+    }
+    .form-card h3 { font-size: 1.35rem; font-weight: 800; margin-bottom: 0.35rem; }
+    .form-card .form-lead { font-size: 0.94rem; color: var(--muted); margin-bottom: 1.5rem; }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .form-field { display: flex; flex-direction: column; gap: 0.4rem; margin-bottom: 1.05rem; }
+    .form-field label { font-size: 0.83rem; font-weight: 700; color: var(--ink); }
+    .form-field label .req { color: var(--accent-text); margin-left: 0.2rem; }
+    .form-field input[type="text"], .form-field input[type="email"], .form-field input[type="tel"],
+    .form-field select, .form-field textarea {
+      font-family: var(--font-body); font-size: 0.95rem; color: var(--ink);
+      background: var(--surface); border: 1.5px solid var(--line); border-radius: 10px;
+      padding: 0.72rem 0.9rem; width: 100%;
+      transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+    }
+    .form-field input::placeholder, .form-field textarea::placeholder { color: var(--muted); opacity: 0.8; }
+    .form-field input:hover, .form-field select:hover, .form-field textarea:hover { border-color: var(--muted); }
+    .form-field input:focus, .form-field select:focus, .form-field textarea:focus {
+      outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px var(--accent-ring);
+    }
+    .form-field textarea { resize: vertical; min-height: 110px; }
+    .form-field select {
+      appearance: none; -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b3451e' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 0.85rem center; background-size: 16px;
+      padding-right: 2.6rem;
+    }
+    .form-field select option { color: #0f2a47; background: #fff; }
+    [data-theme="dark"] .form-field select option { color: #eef3f9; background: #15212f; }
+
+    .check-field { display: flex; align-items: flex-start; gap: 0.7rem; margin: 0.2rem 0 1.2rem; cursor: pointer; }
+    .check-field input { margin-top: 0.24rem; width: 18px; height: 18px; flex: none; accent-color: var(--accent); cursor: pointer; }
+    .check-field label { font-size: 0.86rem; color: var(--body); line-height: 1.55; cursor: pointer; }
+
+    .form-note { font-size: 0.76rem; color: var(--muted); margin-top: -0.5rem; margin-bottom: 1.2rem; }
+    .form-note a { font-weight: 600; }
+
+    .form-success {
+      display: none; text-align: center; padding: 2rem 1.2rem;
+      border-radius: var(--radius-lg); border: 1px dashed var(--accent); background: var(--accent-soft);
+    }
+    .form-success.show { display: block; }
+    .form-success h4 { font-size: 1.3rem; font-weight: 800; margin-bottom: 0.5rem; }
+    .form-success p { color: var(--body); font-size: 0.94rem; margin-bottom: 1.2rem; }
+
+    .contact-side { display: flex; flex-direction: column; gap: 1.1rem; }
+
+    .map-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-sm); }
+    .map-frame { background: var(--tile-bg); position: relative; }
+    .map-frame svg { width: 100%; height: auto; display: block; }
+    .map-frame .map-tag { position: absolute; top: 0.7rem; left: 0.7rem; font-family: var(--font-mono); font-size: 0.58rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.75); background: rgba(0,0,0,0.25); padding: 0.26rem 0.5rem; border-radius: 6px; border: 1px solid rgba(255,255,255,0.12); }
+    .map-body { padding: 1.1rem 1.2rem 1.2rem; display: flex; justify-content: space-between; gap: 1rem; align-items: center; flex-wrap: wrap; }
+    .map-body p { margin: 0; font-size: 0.84rem; color: var(--muted); line-height: 1.5; }
+    .map-body strong { color: var(--ink); display: block; font-size: 0.95rem; }
+
+    .hours-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 1.35rem 1.4rem; box-shadow: var(--shadow-sm); }
+    .hours-card h3 { font-size: 0.98rem; font-weight: 800; letter-spacing: 0.02em; margin-bottom: 0.85rem; display: flex; align-items: center; gap: 0.55rem; }
+    .hours-card h3 svg { width: 19px; height: 19px; color: var(--accent-text); }
+    .hours-card dl { margin: 0; display: flex; flex-direction: column; }
+    .hours-card .row { display: flex; justify-content: space-between; gap: 1rem; padding: 0.42rem 0; border-bottom: 1px dashed var(--line); font-size: 0.88rem; }
+    .hours-card .row:last-child { border-bottom: 0; }
+    .hours-card dt { color: var(--body); font-weight: 600; }
+    .hours-card dd { margin: 0; color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+
+    .call-card {
+      border-radius: var(--radius-lg); background: var(--navy); color: #e7edf5;
+      padding: 1.5rem 1.45rem; box-shadow: var(--shadow-md); position: relative; overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.10);
+    }
+    .call-card::after {
+      content: ""; position: absolute; right: -46px; bottom: -46px; width: 170px; height: 170px; border: 1.5px solid rgba(255,255,255,0.07); border-radius: 50%;
+    }
+    .call-card::before {
+      content: ""; position: absolute; right: -14px; bottom: -14px; width: 90px; height: 90px; border: 1.5px solid rgba(212,90,48,0.35); border-radius: 50%;
+    }
+    .call-card h3 { color: #fff; font-size: 1.18rem; font-weight: 800; margin-bottom: 0.4rem; position: relative; z-index: 1; }
+    .call-card p { font-size: 0.9rem; color: #b9c6d6; margin-bottom: 1rem; position: relative; z-index: 1; }
+    .call-card .btn { position: relative; z-index: 1; }
+
+    /* ============================================================
+       WhatsApp float
+       ============================================================ */
+    .wa-float {
+      position: fixed; right: 1.35rem; bottom: 1.35rem; z-index: 70;
+      display: flex; align-items: center; gap: 0.6rem;
+      background: var(--accent); color: #fff; text-decoration: none;
+      padding: 0.8rem 1.15rem; border-radius: 999px; font-weight: 800; font-size: 0.9rem;
+      box-shadow: 0 12px 28px rgba(179, 69, 30, 0.38);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .wa-float:hover { background: var(--accent-strong); transform: translateY(-3px) scale(1.03); }
+    .wa-float svg { width: 24px; height: 24px; }
+    .wa-float .wa-label { display: none; }
+
+    /* ============================================================
+       Cookie banner
+       ============================================================ */
+    .cookie-banner {
+      position: fixed; left: 1.25rem; right: 1.25rem; bottom: 1.25rem; z-index: 80;
+      max-width: 760px; margin-inline: auto;
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      padding: 1.1rem 1.35rem;
+      display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: center;
+      transform: translateY(24px); opacity: 0; pointer-events: none;
+      transition: transform 0.4s ease, opacity 0.4s ease;
+    }
+    .cookie-banner.show { transform: none; opacity: 1; pointer-events: auto; }
+    .cookie-banner p { font-size: 0.85rem; line-height: 1.55; color: var(--body); margin: 0; }
+    .cookie-banner strong { color: var(--ink); }
+    .cookie-actions { display: flex; gap: 0.6rem; flex-wrap: wrap; }
+    .cookie-actions .btn-secondary { padding: 0.55rem 1rem; font-size: 0.85rem; }
+    .cookie-actions .btn-primary { padding: 0.55rem 1.05rem; font-size: 0.85rem; }
+
+    /* ============================================================
+       Modal (Privacy / Cookie)
+       ============================================================ */
+    .modal { position: fixed; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center; padding: 1.25rem; }
+    .modal[hidden] { display: none; }
+    .modal-backdrop { position: absolute; inset: 0; background: rgba(10, 20, 33, 0.62); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+    .modal-card {
+      position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg);
+      max-width: 560px; width: 100%; max-height: 82vh; overflow: auto;
+      padding: 1.8rem 1.8rem 1.6rem; box-shadow: var(--shadow-md);
+    }
+    .modal-card h2 { font-size: 1.35rem; font-weight: 800; margin-bottom: 0.9rem; padding-right: 2.5rem; }
+    .modal-card p { font-size: 0.92rem; line-height: 1.65; margin-bottom: 0.85rem; }
+    .modal-close { position: absolute; top: 0.9rem; right: 0.9rem; }
+
+    /* ============================================================
+       Footer
+       ============================================================ */
+    .site-footer { background: var(--footer-bg); color: #b9c6d6; position: relative; overflow: hidden; }
+    .site-footer::before {
+      content: ""; position: absolute; inset: 0;
+      background-image: repeating-linear-gradient(45deg, rgba(255,255,255,0.028) 0 1px, transparent 1px 10px);
+      pointer-events: none;
+    }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1.1fr; gap: 2.5rem; padding: 3.4rem 0 2.4rem; position: relative; z-index: 1; }
+    .site-footer .logo-name { color: #fff; }
+    .site-footer .logo-sub { color: #8fa0b5; }
+    .footer-tagline { font-size: 0.9rem; line-height: 1.6; color: #b9c6d6; margin-top: 1.1rem; max-width: 22rem; }
+    .footer-headings { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: #7d90a8; margin: 0 0 1.05rem; font-weight: 700; }
+    .footer-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.55rem; }
+    .footer-links a { color: #c8d3e0; text-decoration: none; font-size: 0.92rem; padding: 0.1rem 0; transition: color 0.2s; }
+    .footer-links a:hover { color: #ef8a54; }
+    .footer-contact { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.8rem; }
+    .footer-contact li { display: flex; gap: 0.7rem; align-items: flex-start; font-size: 0.9rem; line-height: 1.55; }
+    .footer-contact svg { width: 17px; height: 17px; flex: none; color: #ef8a54; margin-top: 0.2rem; }
+    .footer-contact a { color: #c8d3e0; text-decoration: none; }
+    .footer-contact a:hover { color: #ef8a54; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.10);
+      padding: 1.35rem 0 1.5rem;
+      display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; align-items: center; justify-content: space-between;
+      font-size: 0.8rem; color: #8496ac; position: relative; z-index: 1;
+    }
+    .footer-bottom .legal { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+    .footer-bottom .legal button, .footer-bottom .legal a { color: #8fa0b5; background: none; border: 0; cursor: pointer; font: inherit; padding: 0.25rem 0; text-decoration: underline; text-underline-offset: 3px; }
+    .footer-bottom .legal button:hover, .footer-bottom .legal a:hover { color: #ef8a54; }
+    .footer-legal { font-size: 0.76rem; line-height: 1.6; color: #6d7f95; padding-bottom: 2.2rem; position: relative; z-index: 1; max-width: 46rem; }
+    .footer-legal strong { color: #a9b7c8; }
+
+    /* ============================================================
+       Animations / utilities
+       ============================================================ */
+    .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); border: 0; }
+
+    /* ============================================================
+       Responsive
+       ============================================================ */
+    @media (max-width: 1080px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .steps-grid { grid-template-columns: repeat(2, 1fr); gap: 2rem 1.4rem; }
+      .steps-grid::before { display: none; }
+      .advantages-grid { grid-template-columns: repeat(2, 1fr); }
+      .projects-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 960px) {
+      .main-nav { display: none; }
+      .menu-toggle { display: inline-flex; }
+      .header-inner { gap: 0.75rem; }
+      .logo-sub { display: none; }
+      .hero-inner { grid-template-columns: 1fr; gap: 2.4rem; }
+      .hero-plan { max-width: 620px; margin-inline: auto; width: 100%; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+      .testimonials-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 760px) {
+      .header-actions .btn-sm { display: none; }
+      .services-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr; gap: 2.2rem; }
+      .advantages-grid { grid-template-columns: 1fr; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .cookie-banner { grid-template-columns: 1fr; gap: 0.8rem; }
+      .cookie-actions { justify-content: stretch; display: flex; }
+      .cookie-actions .btn { flex: 1; justify-content: center; }
+      .wa-float .wa-label { display: none; }
+      .wa-float { padding: 0.9rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .hero-eyebrow .pulse { animation: none; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+
+  <!-- ============== Header ============== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero" aria-label="Geometri Bianchi — home">
+        <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <rect width="48" height="48" rx="10" fill="#0f2a47"/>
+          <path d="M14 33 24 13 34 33Z" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round"/>
+          <circle cx="24" cy="28" r="2.6" fill="#d45a30"/>
+          <line x1="9" y1="37.5" x2="39" y2="37.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+        </svg>
+        <span class="logo-text">
+          <span class="logo-name">Geometri Bianchi</span>
+          <span class="logo-sub">Studio tecnico · Milano</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigazione principale">
+        <a href="#servizi">Servizi</a>
+        <a href="#come-lavoriamo">Come lavoriamo</a>
+        <a href="#progetti">Progetti</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Attiva o disattiva la modalità scura" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm" href="#contatti">Richiedi preventivo</a>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Apri il menu di navigazione">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Menu mobile" hidden>
+      <a href="#servizi">Servizi</a>
+      <a href="#come-lavoriamo">Come lavoriamo</a>
+      <a href="#vantaggi">Perché sceglierci</a>
+      <a href="#progetti">Progetti</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contatti">Contatti</a>
+      <a class="btn btn-primary" href="#contatti">Richiedi preventivo</a>
+    </nav>
+  </header>
+
+  <main id="contenuto">
+    <!-- ============== Hero ============== -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow reveal"><span class="pulse" aria-hidden="true"></span>Studio di geometri · Milano · dal 2014</p>
+          <h1 id="hero-title" class="reveal">Geometri a Milano: pratiche edilizie, catasto e ristrutturazioni <span class="hl">senza pensieri</span></h1>
+          <p class="hero-sub reveal">Ogni pratica — dalla CILA al permesso di costruire, dal frazionamento al rilievo laser — gestita con scadenze chiare, spiegazioni semplici e un unico referente per l'intero progetto.</p>
+          <div class="hero-ctas reveal">
+            <a class="btn btn-primary" href="#contatti">
+              Preventivo gratuito
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-secondary" href="tel:+390255501234">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Chiama ora
+            </a>
+          </div>
+          <div class="hero-stats reveal">
+            <div class="stat">
+              <div class="stat-num"><span data-count="12">0</span><span class="unit">+</span></div>
+              <p class="stat-label">anni di esperienza</p>
+            </div>
+            <div class="stat">
+              <div class="stat-num"><span data-count="850">0</span><span class="unit">+</span></div>
+              <p class="stat-label">pratiche seguite</p>
+            </div>
+            <div class="stat">
+              <div class="stat-num"><span class="unit">&lt;</span><span data-count="24">0</span><span class="unit">h</span></div>
+              <p class="stat-label">tempo medio di risposta</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-plan reveal" aria-hidden="true">
+          <div class="plan-frame">
+            <!-- Planimetria stilizzata (sfondo tecnico decorativo) -->
+            <svg class="plan-svg" viewBox="0 0 560 430" role="img" aria-label="Planimetria stilizzata di un appartamento a 4 ambienti">
+              <defs>
+                <pattern id="hatchPlan" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                  <line class="p-hatch" x1="0" y1="0" x2="0" y2="7"/>
+                </pattern>
+              </defs>
+
+              <!-- Titolo -->
+              <text class="p-title" x="40" y="26">PLANIMETRIA · 1:60</text>
+              <rect x="36" y="33" width="20" height="3" class="p-accent-fill"/>
+
+              <!-- Torta / Nord -->
+              <g>
+                <circle cx="508" cy="27" r="11" class="p-north" stroke-width="1.4"/>
+                <path d="M508 20 L504.5 31 L511.5 31 Z" class="p-accent-fill"/>
+                <text x="508" y="13" text-anchor="middle" class="p-dim-text" style="font-size:8.5px; letter-spacing:0.2em;">N</text>
+              </g>
+
+              <!-- Pareti esterne -->
+              <rect x="40" y="60" width="440" height="300" class="p-wall"/>
+              <rect x="47" y="67" width="426" height="286" class="p-wall-inset"/>
+
+              <!-- Soggiorno (hatch) -->
+              <rect x="48" y="68" width="183" height="128" fill="url(#hatchPlan)"/>
+
+              <!-- Parete verticale (separa soggiorno / camera) -->
+              <line x1="240" y1="60" x2="240" y2="120" class="p-part"/>
+              <line x1="240" y1="170" x2="240" y2="360" class="p-part"/>
+
+              <!-- Parete orizzontale (separa soggiorno / cucina e bagno) -->
+              <line x1="40" y1="200" x2="60" y2="200" class="p-part"/>
+              <line x1="110" y1="200" x2="170" y2="200" class="p-part"/>
+              <line x1="220" y1="200" x2="240" y2="200" class="p-part"/>
+
+              <!-- Finestre parete superiore -->
+              <rect x="80" y="56.5" width="110" height="9" class="p-window-fill"/>
+              <line x1="80" y1="58.5" x2="190" y2="58.5" class="p-win"/>
+              <line x1="80" y1="63.5" x2="190" y2="63.5" class="p-win"/>
+              <rect x="300" y="56.5" width="140" height="9" class="p-window-fill"/>
+              <line x1="300" y1="58.5" x2="440" y2="58.5" class="p-win"/>
+              <line x1="300" y1="63.5" x2="440" y2="63.5" class="p-win"/>
+
+              <!-- Finestre parete inferiore -->
+              <rect x="50" y="356.5" width="60" height="9" class="p-window-fill"/>
+              <line x1="50" y1="358.5" x2="110" y2="358.5" class="p-win"/>
+              <line x1="50" y1="363.5" x2="110" y2="363.5" class="p-win"/>
+              <rect x="150" y="356.5" width="60" height="9" class="p-window-fill"/>
+              <line x1="150" y1="358.5" x2="210" y2="358.5" class="p-win"/>
+              <line x1="150" y1="363.5" x2="210" y2="363.5" class="p-win"/>
+
+              <!-- Porte -->
+              <!-- Soggiorno → camera -->
+              <line x1="240" y1="120" x2="290" y2="120" class="p-thin"/>
+              <path d="M 290 120 A 50 50 0 0 1 240 170" class="p-thin-faint"/>
+              <!-- Cucina -->
+              <line x1="60" y1="200" x2="60" y2="250" class="p-thin"/>
+              <path d="M 60 250 A 50 50 0 0 0 110 200" class="p-thin-faint"/>
+              <!-- Bagno -->
+              <line x1="170" y1="200" x2="170" y2="250" class="p-thin"/>
+              <path d="M 170 250 A 50 50 0 0 0 220 200" class="p-thin-faint"/>
+
+              <!-- Arredamento soggiorno -->
+              <rect x="70" y="70" width="110" height="26" rx="3" class="p-fixture"/>
+              <rect x="70" y="70" width="110" height="10" rx="3" class="p-fill-soft"/>
+              <ellipse cx="125" cy="146" rx="20" ry="11" class="p-fixture"/>
+
+              <!-- Cucina -->
+              <rect x="48" y="212" width="16" height="132" rx="2" class="p-fixture"/>
+              <circle cx="56" cy="326" r="5" class="p-fixture"/>
+              <rect x="66" y="214" width="26" height="18" rx="2" class="p-fixture"/>
+
+              <!-- Bagno -->
+              <rect x="150" y="314" width="46" height="30" rx="7" class="p-fixture"/>
+              <rect x="216" y="330" width="17" height="22" rx="4" class="p-fixture"/>
+              <circle cx="222" cy="242" r="8" class="p-fixture"/>
+
+              <!-- Camera -->
+              <rect x="330" y="74" width="130" height="88" rx="4" class="p-fixture"/>
+              <rect x="340" y="82" width="28" height="16" rx="3" class="p-fill-soft"/>
+              <rect x="376" y="82" width="28" height="16" rx="3" class="p-fill-soft"/>
+              <line x1="330" y1="120" x2="460" y2="120" class="p-thin-faint"/>
+              <rect x="256" y="312" width="86" height="30" rx="3" class="p-fixture"/>
+              <circle cx="299" cy="298" r="9" class="p-fixture"/>
+
+              <!-- Etichette ambienti -->
+              <text class="p-label" x="140" y="185" text-anchor="middle">SOGGIORNO</text>
+              <text class="p-label" x="68" y="288" text-anchor="middle">CUCINA</text>
+              <text class="p-label" x="172" y="275" text-anchor="middle">BAGNO</text>
+              <text class="p-label" x="368" y="230" text-anchor="middle">CAMERA</text>
+
+              <!-- Quote -->
+              <line x1="40" y1="402" x2="480" y2="402" class="p-thin"/>
+              <line x1="40" y1="396" x2="40" y2="408" class="p-thin"/>
+              <line x1="480" y1="396" x2="480" y2="408" class="p-thin"/>
+              <text class="p-dim-text" x="260" y="396" text-anchor="middle">8,40 m</text>
+              <line x1="502" y1="60" x2="502" y2="360" class="p-thin"/>
+              <line x1="496" y1="60" x2="508" y2="60" class="p-thin"/>
+              <line x1="496" y1="360" x2="508" y2="360" class="p-thin"/>
+              <text class="p-dim-text" x="519" y="209" text-anchor="middle" transform="rotate(90 519 209)" style="font-size:10px;">6,00 m</text>
+
+              <!-- Angoli di registro -->
+              <g class="p-thin-faint">
+                <path d="M40 44 v8 M36 48 h8"/>
+                <path d="M480 44 v8 M476 48 h8"/>
+                <path d="M40 374 v8 M36 378 h8"/>
+                <path d="M480 374 v8 M476 378 h8"/>
+              </g>
+            </svg>
+          </div>
+          <figcaption><span>Planimetria · 1:60</span><span>Relazione grafica 01/2026</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============== Servizi ============== -->
+    <section class="section" id="servizi" aria-labelledby="servizi-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">01 · Servizi</p>
+          <h2 id="servizi-title" class="reveal">Tutto quello che serve, in un unico studio</h2>
+          <p class="reveal">Otto attività professionali gestite da geometra professionista: dal progetto alla consegna, dalla misurazione all'efficienza energetica.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+            <h3>Pratiche edilizie</h3>
+            <p>CILA, SCIA, permesso di costruire, sanatorie ed edilizia libera. Gestite con scadenze verificabili.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><line x1="4" y1="9" x2="20" y2="9"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/></svg></div>
+            <h3>Pratiche catastali</h3>
+            <p>DOCFA, Pregeo, frazionamenti, voltura e aggiornamento delle planimetrie catastali.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L8 20l-5 1 1-5Z"/><path d="M15 5l4 4"/></svg></div>
+            <h3>Progettazione e direzione lavori</h3>
+            <p>Progetti di ristrutturazione e adeguamento, direzione dei lavori e coordinamento della sicurezza.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3.5v5.5c0 4.5-3.2 8.1-8 9.5-4.8-1.4-8-5-8-9.5V6.5z"/><path d="M9 11.5l2.2 2.2L15.5 9"/></svg></div>
+            <h3>Sicurezza nei cantieri</h3>
+            <p>Coordinamento sicurezza (CSC/CSP), PSC e piani di sicurezza per cantieri pubblici e privati.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4L19 19M19 5l-1.6 1.6M6.6 17.4L5 19"/></svg></div>
+            <h3>APE e efficienza energetica</h3>
+            <p>Attestati di prestazione energetica, diagnosi energetiche e soluzioni di risparmio.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="2.6"/></svg></div>
+            <h3>Perizie e consulenze</h3>
+            <p>Valutazioni, stime e perizie giurate: consulenze tecniche per acquisti, contenziosi e pratiche notarili.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.4 6.4"/></svg></div>
+            <h3>Tabelle millesimali</h3>
+            <p>Elaborazione e messa a norma delle tabelle di ripartizione per condomini ed edifici.</p>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2.6"/><path d="M12 1.5v3.5M12 19v3.5M1.5 12H5M19 12h3.5"/></svg></div>
+            <h3>Rilievi con laser scanner</h3>
+            <p>Digitalizzazione del patrimonio: scansioni laser, nuvole di punti e rilievi per progetti e sicurezza.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== Come lavoriamo ============== -->
+    <section class="section section-alt" id="come-lavoriamo" aria-labelledby="come-lavoriamo-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">02 · Come lavoriamo</p>
+          <h2 id="come-lavoriamo-title" class="reveal">Quattro passi, una sola roadmap</h2>
+          <p class="reveal">Processo semplice e trasparente, dal primo sopralluogo alla consegna finale: niente sorprese durante il percorso.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step reveal">
+            <div class="step-num" aria-hidden="true">01</div>
+            <h3>Sopralluogo</h3>
+            <p>Visitiamo l'immobile e la planimetria, valutiamo le condizioni reali e ascoltiamo il tuo progetto.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num" aria-hidden="true">02</div>
+            <h3>Preventivo chiaro</h3>
+            <p>Preventivo scritto, con costi e tempi all'interno, senza clausole nascoste. Sai cosa ti serve e quanto costa prima di iniziare.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num" aria-hidden="true">03</div>
+            <h3>Pratica e progetto</h3>
+            <p>Il tuo referente segue pratica e progetto, verificandone scadenze e adempimenti alla fine della commessa.</p>
+          </div>
+          <div class="step reveal">
+            <div class="step-num" aria-hidden="true">04</div>
+            <h3>Consegna e assistenza</h3>
+            <p>Consegna delle pratiche, dei progetti e delle planimetrie, con assistenza post-consegna fino alla chiusura.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== Perché sceglierci ============== -->
+    <section class="section advantages" id="vantaggi" aria-labelledby="vantaggi-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">03 · Perché sceglierci</p>
+          <h2 id="vantaggi-title" class="reveal">Affidabilità, velocità e trasparenza</h2>
+          <p class="reveal">Quattro motivi per cui i nostri clienti tornano a sceglierci: non per promesse generiche, per risultati verificabili.</p>
+        </div>
+        <div class="advantages-grid">
+          <div class="advantage reveal">
+            <div class="advantage-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M9 14l-1.6 6.5L12 18.3l4.6 2.2L15 14"/></svg></div>
+            <h3>Competenza certificata</h3>
+            <p>Iscritti al Collegio dei Geometri di Milano n. 12345: pratica professionale e aggiornamento sulle normative in vigore.</p>
+          </div>
+          <div class="advantage reveal">
+            <div class="advantage-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="6.5"/><path d="M12 10.5v3l2 1.5"/><path d="M9 2.5h6"/><path d="M12 2.5v3"/></svg></div>
+            <h3>Tempi rapidi</h3>
+            <p>Rispondiamo entro 24 ore e seguiamo ogni pratica con scadenze chiare e verificabili passo dopo passo.</p>
+          </div>
+          <div class="advantage reveal">
+            <div class="advantage-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18l-2.5-1.5L14 21l-2-1.5L10 21l-2.5-1.5L5 21z"/><path d="M8 9h8"/><path d="M8 12.5h8"/></svg></div>
+            <h3>Prezzi trasparenti</h3>
+            <p>Preventivo dettagliato prima dell'inizio del lavoro: nessuna sorpresa sui costi, nessuna voce nascosta.</p>
+          </div>
+          <div class="advantage reveal">
+            <div class="advantage-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="8" r="3.5"/><path d="M4.5 20c0-3.5 2.8-6 6.5-6s6.5 2.5 6.5 6"/></svg></div>
+            <h3>Un unico referente</h3>
+            <p>Un solo contatto per tutte le pratiche, per tutta la durata della commessa: parola di un unico interlocutore.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== Progetti ============== -->
+    <section class="section" id="progetti" aria-labelledby="progetti-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">04 · Progetti realizzati</p>
+          <h2 id="progetti-title" class="reveal">Qualcosa che ti aiuta a immaginare</h2>
+          <p class="reveal">Selezione di lavori eseguiti in Milano e provincia. Gli schemi mostrati sono illustrazioni segnaposto: le fotografie reali saranno aggiunte sulla pubblicazione.</p>
+        </div>
+        <div class="projects-grid">
+          <figure class="project-card reveal">
+            <div class="project-thumb">
+              <svg viewBox="0 0 220 150" role="img" aria-label="Schizzo tecnico segnaposto — villa ristrutturata">
+                <rect width="220" height="150" fill="transparent"/>
+                <g stroke="rgba(255,255,255,0.45)" stroke-width="1" fill="none">
+                  <line x1="0" y1="37.5" x2="220" y2="37.5"/><line x1="0" y1="75" x2="220" y2="75"/><line x1="0" y1="112.5" x2="220" y2="112.5"/>
+                </g>
+                <g stroke="#fff" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+                  <path d="M62 118 V70 L110 42 L158 70 V118 Z"/>
+                  <path d="M98 118 V97 h24 v21"/>
+                  <path d="M74 86 h12 M134 86 h12"/>
+                </g>
+                <g stroke="#ef8a54" stroke-width="1" fill="none">
+                  <line x1="62" y1="128" x2="158" y2="128"/>
+                  <line x1="62" y1="124" x2="62" y2="132"/>
+                  <line x1="158" y1="124" x2="158" y2="132"/>
+                </g>
+                <text x="110" y="144" text-anchor="middle" fill="#ef8a54" font-family="ui-monospace, monospace" font-size="7" letter-spacing="1.5">TAV. 01 · RISTORAZIONE VILLA</text>
+              </svg>
+              <span class="project-tag">Ristrutturazione</span>
+              <span class="project-scale">1:50</span>
+            </div>
+            <figcaption class="project-body">
+              <span class="project-cat">Ristrutturazione integrale</span>
+              <h3>Villa ristrutturata</h3>
+              <p>Via dei Lavanda, Milano · Consegna 2024</p>
+            </figcaption>
+          </figure>
+
+          <figure class="project-card reveal">
+            <div class="project-thumb">
+              <svg viewBox="0 0 220 150" role="img" aria-label="Schizzo tecnico segnaposto — frazionamento">
+                <rect width="220" height="150" fill="transparent"/>
+                <g stroke="rgba(255,255,255,0.45)" stroke-width="1" fill="none">
+                  <line x1="55" y1="0" x2="55" y2="150"/><line x1="110" y1="0" x2="110" y2="150"/><line x1="165" y1="0" x2="165" y2="150"/>
+                </g>
+                <g stroke="#fff" stroke-width="1.6" fill="none">
+                  <rect x="42" y="26" width="136" height="98"/>
+                  <line x1="110" y1="26" x2="110" y2="124"/>
+                  <line x1="42" y1="75" x2="178" y2="75"/>
+                </g>
+                <g fill="#ef8a54" font-family="ui-monospace, monospace" font-size="8.5" letter-spacing="1">
+                  <text x="58" y="56">A1</text><text x="122" y="56">A2</text><text x="58" y="104">B1</text><text x="122" y="104">B2</text>
+                </g>
+                <text x="110" y="144" text-anchor="middle" fill="#ef8a54" font-family="ui-monospace, monospace" font-size="7" letter-spacing="1.5">TAV. 02 · FRAZIONAMENTO</text>
+              </svg>
+              <span class="project-tag">Catasto</span>
+              <span class="project-scale">1:100</span>
+            </div>
+            <figcaption class="project-body">
+              <span class="project-cat">Frazionamento · Tabelle millesimali</span>
+              <h3>Frazionamento condominiale</h3>
+              <p>Via Oberdan, Milano · Consegna 2023</p>
+            </figcaption>
+          </figure>
+
+          <figure class="project-card reveal">
+            <div class="project-thumb">
+              <svg viewBox="0 0 220 150" role="img" aria-label="Schizzo tecnico segnaposto — ufficio riqualificato">
+                <rect width="220" height="150" fill="transparent"/>
+                <g stroke="rgba(255,255,255,0.45)" stroke-width="1" fill="none">
+                  <line x1="0" y1="50" x2="220" y2="50"/><line x1="0" y1="100" x2="220" y2="100"/>
+                </g>
+                <g stroke="#fff" stroke-width="1.6" fill="none">
+                  <path d="M78 128 V30 h64 V128"/>
+                  <path d="M78 128 H142"/>
+                  <rect x="88" y="42" width="10" height="12"/><rect x="104" y="42" width="10" height="12"/><rect x="120" y="42" width="10" height="12"/>
+                  <rect x="88" y="64" width="10" height="12"/><rect x="104" y="64" width="10" height="12"/><rect x="120" y="64" width="10" height="12"/>
+                  <path d="M102 128 V106 h16 v22"/>
+                </g>
+                <text x="110" y="144" text-anchor="middle" fill="#ef8a54" font-family="ui-monospace, monospace" font-size="7" letter-spacing="1.5">TAV. 03 · SCIA UFFICIO</text>
+              </svg>
+              <span class="project-tag">Edilizia</span>
+              <span class="project-scale">1:100</span>
+            </div>
+            <figcaption class="project-body">
+              <span class="project-cat">Pratica edilizia · SCIA</span>
+              <h3>Ufficio riqualificato</h3>
+              <p>Via San Babila, Milano · Consegna 2023</p>
+            </figcaption>
+          </figure>
+
+          <figure class="project-card reveal">
+            <div class="project-thumb">
+              <svg viewBox="0 0 220 150" role="img" aria-label="Schizzo tecnico segnaposto — APE e efficienza">
+                <rect width="220" height="150" fill="transparent"/>
+                <g stroke="rgba(255,255,255,0.45)" stroke-width="1" fill="none">
+                  <line x1="0" y1="37.5" x2="220" y2="37.5"/><line x1="0" y1="112.5" x2="220" y2="112.5"/>
+                </g>
+                <g stroke="#fff" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round">
+                  <path d="M60 122 V80 L110 52 L160 80 V122 Z"/>
+                  <path d="M97 122 V100 h26 v22"/>
+                  <path d="M110 12 v-4 M110 33 v-4 M78 26 l-3-3 M142 26 l3-3 M82 34 l-3 3 M138 34 l3 3"/>
+                  <circle cx="110" cy="23" r="8"/>
+                </g>
+                <text x="110" y="144" text-anchor="middle" fill="#ef8a54" font-family="ui-monospace, monospace" font-size="7" letter-spacing="1.5">TAV. 04 · APE &amp; EFFICIENZA</text>
+              </svg>
+              <span class="project-tag">Energia</span>
+              <span class="project-scale">1:80</span>
+            </div>
+            <figcaption class="project-body">
+              <span class="project-cat">APE · Efficienza energetica</span>
+              <h3>APE e piccoli lavori</h3>
+              <p>Monza · Consegna 2024</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== Recensioni ============== -->
+    <section class="section section-alt" id="recensioni" aria-labelledby="recensioni-title">
+      <div class="container">
+        <div class="section-head center">
+          <p class="eyebrow reveal">05 · Recensioni</p>
+          <h2 id="recensioni-title" class="reveal">Cosa dicono i nostri clienti</h2>
+          <p class="reveal">Testimonianze di esempio — da sostituire con i feedback reali dei clienti storici.</p>
+        </div>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial reveal">
+            <div class="stars" aria-label="Valutazione 5 su 5" role="img">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+            </div>
+            <p class="quote">“Il geometra ci ha seguito dalla CILA alla fine dei lavori: tempi rispettati, nessuna sorpresa nei costi. Consigliato.”</p>
+            <footer>
+              <span class="avatar" aria-hidden="true">LM</span>
+              <cite><strong>Laura M.</strong><span>Milano · Ristrutturazione</span></cite>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <div class="stars" aria-label="Valutazione 5 su 5" role="img">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+            </div>
+            <p class="quote">“Abbiamo affidato l'APE e il frazionamento allo studio: chiaro, competente e veloce. Grazie!”</p>
+            <footer>
+              <span class="avatar" aria-hidden="true">MT</span>
+              <cite><strong>Marco T.</strong><span>Sesto San Giovanni · Frazionamento</span></cite>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial reveal">
+            <div class="stars" aria-label="Valutazione 5 su 5" role="img">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+            </div>
+            <p class="quote">“Coinvolgimento e spiegazioni semplici, anche per chi non ha formazione tecnica. Molto soddisfatti.”</p>
+            <footer>
+              <span class="avatar" aria-hidden="true">AR</span>
+              <cite><strong>Anna R.</strong><span>Monza · APE e lavori</span></cite>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== FAQ ============== -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">06 · Domande frequenti</p>
+          <h2 id="faq-title" class="reveal">FAQ</h2>
+          <p class="reveal">Le risposte alle domande più frequenti per i nostri clienti.</p>
+        </div>
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <h3 style="margin:0">
+              <button class="faq-q" type="button" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
+                Quanto costa una CILA a Milano?
+                <span class="faq-chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a1" role="region" aria-labelledby="faq-q1">
+              <div class="faq-panel-inner"><p>Il costo dipende dalla complessità e dalle dimensioni dell'intervento: una CILA standard costa molto meno di un permesso di costruire, ma non esistono tariffe uniche per tutti. Alla base di ogni pratica c'è il preventivo scritto, con costi e tempi, da firmare prima di iniziare. È il punto di partenza più onesto per non creare spiacevoli sorprese.</p></div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 style="margin:0">
+              <button class="faq-q" type="button" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
+                Quanto tempo serve per una pratica catastale?
+                <span class="faq-chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a2" role="region" aria-labelledby="faq-q2">
+              <div class="faq-panel-inner"><p>Tipicamente da 2 a 4 settimane per un DOCFA o una pratica semplice, con variazioni per frazionamenti, volture e allarme. I tempi certi li definiamo insieme nel preventivo, con il nostro impegno di seguire la pratica fino alla consegna e alla chiusura.</p></div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 style="margin:0">
+              <button class="faq-q" type="button" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
+                Cosa fa un geometra?
+                <span class="faq-chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a3" role="region" aria-labelledby="faq-q3">
+              <div class="faq-panel-inner"><p>Un geometra è un tecnico specializzato nelle misurazioni e nella progettazione: pratiche edilizie e catastali, rilievi, sicurezza nei cantieri, pianificazione e efficienza energetica. Il suo lavoro collega progetto, conteggio e consegna finale in modo chiaro per chi ordina il lavoro.</p></div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 style="margin:0">
+              <button class="faq-q" type="button" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">
+                Qual è la differenza tra CILA e permesso di costruire?
+                <span class="faq-chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a4" role="region" aria-labelledby="faq-q4">
+              <div class="faq-panel-inner"><p>La CILA è una comunicazione per interventi di modesta entità (rifacimento facciate, cambio d'uso di locali) che non richiede deposito di progetto. Il permesso di costruire è invece richiesto per interventi significativi e richiede progetto, approvazione e tempi obbligatori. Nel preventivo ti indichiamo sempre quale è la strada giusta per il tuo lavoro.</p></div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3 style="margin:0">
+              <button class="faq-q" type="button" id="faq-q5" aria-expanded="false" aria-controls="faq-a5">
+                Lo studio è presente fuori dal capoluogo?
+                <span class="faq-chevron" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-a5" role="region" aria-labelledby="faq-q5">
+              <div class="faq-panel-inner"><p>Sì: operiamo in Milano e in tutta la provincia — Monza, Lodi, Bresso, Rho e zone limitrofe. Il sopralluogo è il primo passo per valutare ogni caso: per alcune località potremmo chiedere di spostarci di persona.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============== Contatti ============== -->
+    <section class="section section-alt" id="contatti" aria-labelledby="contatti-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">07 · Contatti</p>
+          <h2 id="contatti-title" class="reveal">Hai un progetto o una pratica? Parliamone.</h2>
+          <p class="reveal">Compila il modulo o chiamaci: ti risponderemo entro 24 ore lavorative con un preventivo chiaro, senza impegno.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="form-card reveal">
+            <h3>Richiedi un preventivo</h3>
+            <p class="form-lead">Modulo dimostrativo: collegalo alla tua casella di posta o a un servizio di invio (Formspree, EmailJS, FormSubmit) prima della pubblicazione.</p>
+            <form id="form-preventivo" action="#" method="post" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="nome">Nome e cognome <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(obbligatorio)</span></label>
+                  <input type="text" id="nome" name="nome" autocomplete="name" required placeholder="Mario Rossi">
+                </div>
+                <div class="form-field">
+                  <label for="email">Email <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(obbligatorio)</span></label>
+                  <input type="email" id="email" name="email" autocomplete="email" required placeholder="mario.rossi@esempio.it">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="telefono">Telefono <span class="visually-hidden">(opzionale)</span></label>
+                  <input type="tel" id="telefono" name="telefono" autocomplete="tel" inputmode="tel" placeholder="+39 333 1234567">
+                </div>
+                <div class="form-field">
+                  <label for="servizio">Tipo di servizio <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(obbligatorio)</span></label>
+                  <select id="servizio" name="servizio" required>
+                    <option value="" disabled selected>Seleziona un servizio</option>
+                    <option>Pratiche edilizie (CILA, SCIA, permesso di costruire)</option>
+                    <option>Pratiche catastali (DOCFA, Pregeo, frazionamenti)</option>
+                    <option>Progettazione e direzione lavori</option>
+                    <option>Sicurezza nei cantieri</option>
+                    <option>APE e efficienza energetica</option>
+                    <option>Perizie e consulenze</option>
+                    <option>Tabelle millesimali</option>
+                    <option>Rilievi con laser scanner</option>
+                    <option>Altro</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="messaggio">Messaggio <span class="req" aria-hidden="true">*</span><span class="visually-hidden">(obbligatorio)</span></label>
+                <textarea id="messaggio" name="messaggio" required rows="4" placeholder="Descrivi il tuo progetto, la pratica o la necessità che vuoi affrontare…"></textarea>
+              </div>
+              <div class="check-field">
+                <input type="checkbox" id="consenso" name="consenso" required>
+                <label for="consenso">Ho letto e accetto l'informativa privacy sul trattamento dei dati (GDPR) per essere ricontattato. <span aria-hidden="true">*</span></label>
+              </div>
+              <p class="form-note"><a href="#" data-modal="privacy">Informativa privacy</a> · <a href="#" data-modal="cookie">Cookie policy</a></p>
+              <button class="btn btn-primary" type="submit" style="width:100%; justify-content:center; padding: 0.95rem 1.4rem; font-size: 1rem;">
+                Invia la richiesta
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg>
+              </button>
+            </form>
+            <div class="form-success" id="form-success" role="status" tabindex="-1">
+              <h4>Grazie! Richiesta ricevuta.</h4>
+              <p>Ti ricontatteremo entro 24 ore lavorative. Se il messaggio riguarda un caso urgente, puoi chiamare lo studio al +39 02 5550 1234.</p>
+              <button class="btn btn-secondary btn-sm" id="form-reset" type="button">Invia un'altra richiesta</button>
+            </div>
+          </div>
+
+          <aside class="contact-side">
+            <div class="map-card reveal">
+              <div class="map-frame">
+                <svg viewBox="0 0 440 260" role="img" aria-label="Mappa segnaposto dello studio in Via delle Industrie, Milano">
+                  <rect width="440" height="260" fill="#10294a"/>
+                  <g stroke="rgba(255,255,255,0.10)" stroke-width="1" fill="none">
+                    <line x1="0" y1="65" x2="440" y2="65"/><line x1="0" y1="130" x2="440" y2="130"/><line x1="0" y1="195" x2="440" y2="195"/>
+                    <line x1="88" y1="0" x2="88" y2="260"/><line x1="176" y1="0" x2="176" y2="260"/><line x1="264" y1="0" x2="264" y2="260"/><line x1="352" y1="0" x2="352" y2="260"/>
+                  </g>
+                  <g stroke="rgba(255,255,255,0.16)" stroke-width="2" fill="none">
+                    <path d="M0 195 H200 V75 H440"/>
+                  </g>
+                  <g stroke="rgba(255,255,255,0.28)" stroke-width="4" fill="none" opacity="0.55">
+                    <line x1="120" y1="0" x2="120" y2="260"/>
+                    <line x1="0" y1="130" x2="440" y2="130"/>
+                  </g>
+                  <g fill="none" stroke="#ef8a54" stroke-width="1.6">
+                    <circle cx="240" cy="106" r="7"/>
+                    <path d="M240 96 L240 34" stroke-dasharray="3 4"/>
+                  </g>
+                  <circle cx="240" cy="96" r="15" fill="#b3451e" opacity="0.18"/>
+                  <path d="M240 92 c0-11 -8.5-16 -15-7.5 -2 3 -2 6.5 0 9 l15 18.5 15 -18.5 c2 -3 2 -6.5 0 -9 c-6.5 -8.5 -15 -3.5 -15 7.5 z" fill="#ef8a54" stroke="#7a2a0e" stroke-width="1.5" transform="translate(0 2)"/>
+                  <circle cx="240" cy="88" r="4.5" fill="#0f2a47"/>
+                  <text x="240" y="122" text-anchor="middle" fill="#f4c8ae" font-family="ui-monospace, monospace" font-size="8" letter-spacing="1.6">STUDIO</text>
+                  <text x="24" y="240" fill="rgba(255,255,255,0.5)" font-family="ui-monospace, monospace" font-size="7" letter-spacing="1.2">VIA DELLE INDUSTRIE</text>
+                </svg>
+                <span class="map-tag">Mappa segnaposto</span>
+              </div>
+              <div class="map-body">
+                <p><strong>Geometri Bianchi</strong>Via delle Industrie 12<br>20146 Milano (MI)</p>
+                <a class="btn btn-secondary btn-sm" href="https://maps.google.com/?q=Via+delle+Industrie+12%2C+Milano" target="_blank" rel="noopener">Apri in Google Maps</a>
+              </div>
+            </div>
+
+            <div class="hours-card reveal">
+              <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2.5"/></svg>Orari dello studio</h3>
+              <dl>
+                <div class="row"><dt>Lunedì – Venerdì</dt><dd>8:30 – 18:30</dd></div>
+                <div class="row"><dt>Sabato</dt><dd>9:00 – 12:30</dd></div>
+                <div class="row"><dt>Domenica e festivi</dt><dd>Chiuso</dd></div>
+              </dl>
+            </div>
+
+            <div class="call-card reveal">
+              <h3>Hai bisogno di una risposta immediata?</h3>
+              <p>Chiama lo studio: ti rispondiamo entro 24 ore lavorative.</p>
+              <a class="btn btn-primary" href="tel:+390255501234">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                +39 02 5550 1234
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============== Footer ============== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="#hero" aria-label="Geometri Bianchi — torna all'inizio">
+            <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+              <rect width="48" height="48" rx="10" fill="#0f2a47"/>
+              <path d="M14 33 24 13 34 33Z" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round"/>
+              <circle cx="24" cy="28" r="2.6" fill="#d45a30"/>
+              <line x1="9" y1="37.5" x2="39" y2="37.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+            </svg>
+            <span class="logo-text">
+              <span class="logo-name">Geometri Bianchi</span>
+              <span class="logo-sub">Studio tecnico · Milano</span>
+            </span>
+          </a>
+          <p class="footer-tagline">Geometri a Milano e provincia: pratiche edilizie, catastali, sicurezza nei cantieri, APE e rilievi — con scadenze chiare e un unico referente.</p>
+        </div>
+        <nav aria-label="In questa pagina">
+          <h2 class="footer-headings">In questa pagina</h2>
+          <ul class="footer-links">
+            <li><a href="#servizi">Servizi</a></li>
+            <li><a href="#come-lavoriamo">Come lavoriamo</a></li>
+            <li><a href="#vantaggi">Perché sceglierci</a></li>
+            <li><a href="#progetti">Progetti realizzati</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contatti">Contatti</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2 class="footer-headings">Contatti</h2>
+          <ul class="footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>Via delle Industrie 12<br>20146 Milano (MI)</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+390255501234">+39 02 5550 1234</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              <a href="mailto:info@geometri-bianchi.it">info@geometri-bianchi.it</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="legal">
+          <button type="button" data-modal="privacy">Privacy Policy</button>
+          <button type="button" data-modal="cookie">Cookie Policy</button>
+        </div>
+        <span>© 2026 Geometri Bianchi · Tutti i diritti riservati</span>
+      </div>
+      <p class="footer-legal"><strong>P.IVA 01234567890</strong> · Studio di Geometri Bianchi — Geom. Andrea Bianchi, iscritto al Collegio dei Geometri di Milano n. 12345 · Attivo dal 2014 · <a href="#hero" style="color:#c8d3e0;">Torna all'inizio ↑</a></p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp flottante -->
+  <a class="wa-float" href="https://wa.me/390255501234?text=Buongiorno%2C%20vorrei%20un%20preventivo%20per%20una%20pratica" target="_blank" rel="noopener noreferrer" aria-label="Scrivici su WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5c-1.5 0-3-.4-4.2-1.1L3 20l1.2-4.8a8.4 8.4 0 1 1 16.8-3.7z"/><path d="M16.3 12.3l-1.6-.8a1 1 0 0 0-1.15.5l-.7.9a5.4 5.4 0 0 1-2.35-2.35l.9-.7a1 1 0 0 0 .5-1.15l-.8-1.6a.9.9 0 0 0-.75-.45l-1.05.25a2.3 2.3 0 0 0-1.1 1.35c0 1.9-1 4.9-2.55 6.45-1.55 1.55-3.2 2.3-5 2.45-.7.1-1.4-.05-2-.35-.55-.25-1.05-.7-1.45-1.3l-.35-.5a1 1 0 0 1-.45-.75l.25-1.05a.9.9 0 0 0-.15-1.07Z"/></svg>
+    <span class="wa-label">WhatsApp</span>
+  </a>
+
+  <!-- Banner cookie -->
+  <div class="cookie-banner" id="cookie-banner" role="dialog" aria-label="Informazioni sui cookie" hidden>
+    <p><strong>Questo sito usa solo cookie tecnici</strong> per funzionare correttamente. Nessun cookie di terze parti o di tracciamento è inserito. Le tue preferenze sono salvate localmente nel browser.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-secondary" type="button" data-choice="minimal">Solo tecnici</button>
+      <button class="btn btn-primary" type="button" data-choice="all">Accetta tutti</button>
+    </div>
+  </div>
+
+  <!-- Modal Privacy / Cookie -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-card">
+      <button class="icon-btn modal-close" type="button" aria-label="Chiudi la finestra" data-modal-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <h2 id="modal-title">Privacy Policy</h2>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+      var root = document.documentElement;
+      var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* ---- Tema scuro/chiaro ---- */
+      var themeToggle = document.getElementById('theme-toggle');
+      var mediaDark = window.matchMedia('(prefers-color-scheme: dark)');
+      function applyTheme(theme) {
+        root.setAttribute('data-theme', theme);
+        themeToggle.setAttribute('aria-pressed', theme === 'dark' ? 'true' : 'false');
+      }
+      var storedTheme = null;
+      try { storedTheme = localStorage.getItem('theme'); } catch (e) {}
+      applyTheme(storedTheme || (mediaDark.matches ? 'dark' : 'light'));
+      themeToggle.addEventListener('click', function () {
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+      });
+      mediaDark.addEventListener('change', function (e) {
+        var stored = null;
+        try { stored = localStorage.getItem('theme'); } catch (e) {}
+        if (!stored) applyTheme(e.matches ? 'dark' : 'light');
+      });
+
+      /* ---- Header sticky con ombra ---- */
+      var header = document.getElementById('site-header');
+      function onScroll() { header.classList.toggle('is-scrolled', window.scrollY > 8); }
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      /* ---- Menu mobile ---- */
+      var menuToggle = document.getElementById('menu-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+      menuToggle.addEventListener('click', function () {
+        var open = menuToggle.getAttribute('aria-expanded') !== 'true';
+        menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        mobileMenu.hidden = !open;
+        menuToggle.setAttribute('aria-label', open ? 'Chiudi il menu di navigazione' : 'Apri il menu di navigazione');
+        if (open) { var first = mobileMenu.querySelector('a'); if (first) first.focus(); }
+      });
+      mobileMenu.addEventListener('click', function (e) {
+        if (e.target.closest('a')) { mobileMenu.hidden = true; menuToggle.setAttribute('aria-expanded', 'false'); }
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !mobileMenu.hidden) {
+          mobileMenu.hidden = true;
+          menuToggle.setAttribute('aria-expanded', 'false');
+          menuToggle.focus();
+        }
+      });
+
+      /* ---- Reveal animations ---- */
+      var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+      var byParent = new Map();
+      revealEls.forEach(function (el) {
+        var key = el.parentNode;
+        if (!byParent.has(key)) byParent.set(key, []);
+        byParent.get(key).push(el);
+      });
+      byParent.forEach(function (list) {
+        list.forEach(function (el, idx) { el.style.transitionDelay = (idx * 90) + 'ms'; });
+      });
+
+      if (!reducedMotion && 'IntersectionObserver' in window) {
+        var revealIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealIO.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+        revealEls.forEach(function (el) { revealIO.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+
+      /* ---- Numeri di fiducia animati ---- */
+      function animateCounter(el) {
+        var target = parseInt(el.getAttribute('data-count') || '0', 10);
+        var duration = 1300;
+        if (reducedMotion) { el.textContent = target; return; }
+        var start = null;
+        function step(t) {
+          if (!start) start = t;
+          var p = Math.min((t - start) / duration, 1);
+          var eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(eased * target);
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
+      }
+      var counters = document.querySelectorAll('[data-count]');
+      if ('IntersectionObserver' in window) {
+        var counterIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) { animateCounter(entry.target); counterIO.unobserve(entry.target); }
+          });
+        }, { threshold: 0.5 });
+        counters.forEach(function (c) { counterIO.observe(c); });
+      } else {
+        counters.forEach(function (c) { c.textContent = c.getAttribute('data-count'); });
+      }
+
+      /* ---- FAQ fisarmonica ---- */
+      document.querySelectorAll('.faq-item > h3 > button').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var item = btn.closest('.faq-item');
+          var open = item.classList.toggle('open');
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+      });
+
+      /* ---- Form preventivo ---- */
+      var form = document.getElementById('form-preventivo');
+      var success = document.getElementById('form-success');
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+        form.hidden = true;
+        success.classList.add('show');
+        success.setAttribute('tabindex', '-1');
+        success.focus();
+      });
+      document.getElementById('form-reset').addEventListener('click', function () {
+        form.reset();
+        success.classList.remove('show');
+        form.hidden = false;
+        document.getElementById('nome').focus();
+      });
+
+      /* ---- Banner cookie ---- */
+      var cookieBanner = document.getElementById('cookie-banner');
+      var cookieChoice = null;
+      try { cookieChoice = localStorage.getItem('cookie-consent'); } catch (e) {}
+      if (!cookieChoice) {
+        setTimeout(function () {
+          cookieBanner.hidden = false;
+          cookieBanner.classList.add('show');
+        }, 800);
+      }
+      cookieBanner.querySelectorAll('button[data-choice]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          try { localStorage.setItem('cookie-consent', btn.getAttribute('data-choice') || 'minimal'); } catch (e) {}
+          cookieBanner.classList.remove('show');
+          setTimeout(function () { cookieBanner.hidden = true; }, 350);
+        });
+      });
+
+      /* ---- Modal Privacy / Cookie ---- */
+      var modal = document.getElementById('modal');
+      var modalTitle = document.getElementById('modal-title');
+      var modalBody = document.getElementById('modal-body');
+      var lastFocus = null;
+      var modalContent = {
+        privacy: {
+          title: 'Informativa privacy',
+          html: '<p>I dati personali inviati tramite il modulo di contatto sono trattati esclusivamente per rispondere alla tua richiesta, nel rispetto del Regolamento (UE) 2016/679 (GDPR).</p><p>I dati non vengono ceduti a terzi né utilizzati per scopi diversi dal contatto, salvo obbligo di legge. Puoi chiedere in qualsiasi momento la consultazione, la rettifica o la cancellazione dei dati scrivendo all\'indirizzo email dello studio.</p><p>Questo testo è un segnaposto: va sostituito con l\'informativa privacy personalizzata dell\'azienda prima della pubblicazione.</p>'
+        },
+        cookie: {
+          title: 'Cookie policy',
+          html: '<p>Questo sito utilizza solo cookie tecnici necessari al funzionamento (ad esempio la memorizzazione della preferenza tema). Nessun cookie di terze parti né tracciamento è inserito.</p><p>Puoi cancellare i cookie dal browser in qualsiasi momento: il sito continuerà a funzionare correttamente, con il tema riportato all\'impostazione di sistema.</p><p>Questo testo è un segnaposto: va sostituito con la cookie policy personalizzata dell\'azienda prima della pubblicazione.</p>'
+        }
+      };
+      function openModal(key) {
+        var content = modalContent[key];
+        if (!content) return;
+        lastFocus = document.activeElement;
+        modalTitle.textContent = content.title;
+        modalBody.innerHTML = content.html;
+        modal.hidden = false;
+        document.body.style.overflow = 'hidden';
+        var closeBtn = modal.querySelector('.modal-close');
+        if (closeBtn) closeBtn.focus();
+      }
+      function closeModal() {
+        modal.hidden = true;
+        document.body.style.overflow = '';
+        if (lastFocus && lastFocus.focus) lastFocus.focus();
+      }
+      document.querySelectorAll('[data-modal]').forEach(function (el) {
+        el.addEventListener('click', function (e) { e.preventDefault(); openModal(el.getAttribute('data-modal')); });
+      });
+      modal.querySelectorAll('[data-modal-close]').forEach(function (el) {
+        el.addEventListener('click', closeModal);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !modal.hidden) closeModal();
+      });
+    })();
+  </script>
+</body>
+</html>
